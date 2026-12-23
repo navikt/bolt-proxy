@@ -38,7 +38,7 @@ jobs:
           persist-credentials: false
       - name: Build and push outbound image
         id: build
-        uses: nais/docker-build-push@v1.0.0
+        uses: nais/docker-build-push@v1.0.2
         with:
           team: appsec
           image_suffix: outbound
@@ -60,7 +60,7 @@ jobs:
           persist-credentials: false
       - name: Build and push inbound image
         id: build
-        uses: nais/docker-build-push@v1.0.0
+        uses: nais/docker-build-push@v1.0.2
         with:
           team: appsec
           image_suffix: inbound
